@@ -13,39 +13,39 @@ background-clip: initial;
 }
 
 a[aria-label="tiktok"]{
-  background-image: url(/img/icones/Tiktok.svg);
+  background-image: url(/Assets/Icons/discord.svg);
 
   &:hover{
-    background-image: url(/img/icones/tiktok-hover.svg);
+    background-image: url(/Assets/Icons/discord-hover.svg);
   }
   
 }
 
 a[aria-label="instagram"]{
-  background-image: url(/img/icones/Instagram.svg);
+  background-image: url(/Assets/Icons/instagram.svg);
 
   &:hover{
-    background-image: url(/img/icones/Instagram-hover.svg);
+    background-image: url(/Assets/Icons/instagram-hover.svg);
   }
   
 }
 
 
 a[aria-label="twiter"]{
-  background-image: url(/img/icones/Twitter.svg);
+  background-image: url(/Assets/Icons/twitter.svg);
 
   &:hover{
-    background-image: url(/img/icones/Twitter-hover.svg);
+    background-image: url(/Assets/Icons/twitter-hover.svg);
   }
   
 }
 
 
 a[aria-label="discord"]{
-  background-image: url(/img/icones/Discord.svg);
+  background-image: url(/Assets/Icons/discord.svg);
 
   &:hover{
-    background-image: url(/img/icones/Discord-hover.svg);
+    background-image: url(/Assets/Icons/discord-hover.svg);
   }
   
 }

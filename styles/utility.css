@@ -18,9 +18,9 @@
 
 .container{
   --max-width:275px;
-  width: min(var(--max-width),100% - var(-px-lg)*2);
+  width: min(var(--max-width),100% - var(--px-lg)*2);
   margin-inline: auto;
-  border: solid violet;
+  /*border: solid violet;*/
 
 
 }
@@ -35,18 +35,23 @@
 .flex{
   display: flex;
 }
+.items-center{
+  align-items: center;
+
+}
 .gap-1{
   gap: 1rem;
 }
-.flex{
-  display: grid;
+.gap-1\.5 {
+  gap: 1.5rem;
 }
 
-@media(width>-80em){
+
+@media (width >= 80em){
   .container{
     --max-width:80rem;
   }
-}
+
 .desktop-only{
   display: initial;
 }
@@ -54,4 +59,5 @@
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
 
+}
 }
