@@ -1,53 +1,43 @@
-a.social{
-  --bg-img:"";
+a.social {
+
+  --bg-img: "";
   background-image: var(--bg-img);
   width: 1.5rem;
   height: 1.5rem;
   display: block;
 
-    
--webkit-background-clip:initial;
-background-clip: initial;
+  -webkit-background-clip: initial;
+  background-clip: initial;
 
+  &[aria-label="tiktok"] {
+    --bg-img: url(../Assets/Icons/tiktok.svg);
 
-}
-
-a[aria-label="tiktok"]{
-  background-image: url(/Assets/Icons/discord.svg);
-
-  &:hover{
-    background-image: url(/Assets/Icons/discord-hover.svg);
+    &:hover {
+      --bg-img: url(../Assets/Icons/tiktok-hover.svg);
+    }
   }
-  
-}
 
-a[aria-label="instagram"]{
-  background-image: url(/Assets/Icons/instagram.svg);
+  &[aria-label="instagram"] {
+    --bg-img: url(../Assets/Icons/instagram.svg);
 
-  &:hover{
-    background-image: url(/Assets/Icons/instagram-hover.svg);
+    &:hover {
+      --bg-img: url(../Assets/Icons/instagram-hover.svg);
+    }
   }
-  
-}
 
+  &[aria-label="twitter"] {
+    --bg-img: url(../Assets/Icons/twitter.svg);
 
-a[aria-label="twiter"]{
-  background-image: url(/Assets/Icons/twitter.svg);
-
-  &:hover{
-    background-image: url(/Assets/Icons/twitter-hover.svg);
+    &:hover {
+      --bg-img: url(../Assets/Icons/twitter-hover.svg);
+    }
   }
-  
-}
 
+  &[aria-label="discord"] {
+    --bg-img: url(../Assets/Icons/discord.svg);
 
-a[aria-label="discord"]{
-  background-image: url(/Assets/Icons/discord.svg);
-
-  &:hover{
-    background-image: url(/Assets/Icons/discord-hover.svg);
+    &:hover {
+      --bg-img: url(../Assets/Icons/discord-hover.svg);
+    }
   }
-  
 }
-
-

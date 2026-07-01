@@ -1,84 +1,81 @@
-.btn{
+.btn {
   --btn-bg-color: var(--text-color-primary);
   --btn-color: var(--bg-color);
+
   border: 0;
+  background-color: transparent;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  width: fit-content;
 
-  border-radius:  .5rem;
-  font: var(--fw-md) var(--fs-base) /1.5rem var(--ff-sans);
-  cursor: pointer;
+  width: fit-content;
 
   background: var(--btn-bg-color);
   color: var(--btn-color);
-
+  font: var(--fw-md) var(--fs-paragraph) / 1.5rem var(--ff-sans);
+  border-radius: 0.5rem;
+  cursor: pointer;
 }
-.btn:hover{
+
+.btn:hover {
   --btn-bg-color: linear-gradient(
     90deg,
     var(--brand-color-secondary) 0%,
     var(--brand-color-primary) 100%
   );
-  --btn-color: var(--surface-color);
-    
--webkit-background-clip:initial;
-background-clip:initial;
+  --btn-color: var(surface-color);
+
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  color: var(--btn-color);
 }
 
-
-.btn-sm{
-  padding: .5rem 1rem;
-  font-size: var(--fs-sm);
-
-}
-.btn-md{
-  padding: .75rem 1.5rem;
-  font-size: var(--fs-base);
-
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: var(--fs-span);
 }
 
-.btn-lg{
+.btn-md {
+  padding: 0.75rem 1.5rem;
+  font-size: var(--fs-paragraph);
+}
+
+.btn-lg {
   padding: 1rem 2rem;
   font-size: 1.125rem;
-
 }
+
 .btn[aria-label] {
   position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    inset: 1px;
+    background-color: var(--bg-color);
+  }
+
+  &::after {
+    content: attr(aria-label);
+    background: var(--btn-bg-color);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+    z-index: 1;
+  }
 }
 
-.btn[aria-label]::before {
-  content: "";
-  position: absolute;
-  border-radius: inherit;
-  inset: 0.09375rem;
-  background-color: var(--bg-color);
+@media (width >= 80em) {
+  .btn-sm {
+    padding: 0.75rem 1.5rem;
+    font-size: var(--fs-paragraph);
+  }
+
+  .btn-md {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+  }
 }
-
-.btn[aria-label]::after {
-  content: attr(aria-label);
-  position: relative;
-  z-index: 1;
-  background: var(--btn-bg-color);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@media(width>=80em){
-
-.btn-sm{
-  padding: .75rem 1.5rem;
-  font-size: var(--fs-base);
-
-}
-
-.btn-md{
-  padding: 1rem 2rem;
-  font-size: 1.125rem;
-
-}
-
-}
- 
